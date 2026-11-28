@@ -1,38 +1,40 @@
 # Code Design by Ramón Guillén
 
-**Universal Analytical Design System · v2.8**
+**Universal Analytical Design System**
 
-Universal, modular and adaptive design system skill for building professional analytical interfaces with AI. Created by Ramón Guillén.
+A modular instruction skill for professional analytical interfaces with AI. Created by Ramón Guillén.
 
-## Download
+## Downloads
 
-Visit [Releases](https://github.com/guillenr209-del/code-design-by-ramon-guillen/releases) for published installable ZIP packages. Select `code-design-by-ramon-guillen-v2.8.zip` when the v2.8 release is available, not GitHub's automatically generated source-code archive.
+The latest published installable ZIP is available in [Releases](https://github.com/guillenr209-del/code-design-by-ramon-guillen/releases/latest). Download the explicitly named skill ZIP, not the automatic source-code archives. The v2.9 package is prepared; its release asset must be published separately. The v2.8.0 release remains available.
+
+## v2.9 changes
+
+- [Button Component System](references/buttons.md): reusable action hierarchy, appearance, format, semantics, sizes, states, accessible interaction and QA.
+- [Mandatory Color Distribution Protocol](references/color-distribution.md): ordered first color 60% Primary, second 30% Secondary, third 10% Accent across the overall composition, with no role swaps and accessibility/semantic safeguards.
+- All v2.8 modules and reference assets retained in the prepared installable package.
 
 ## Features
 
 - Standard and adaptive Hero KPI cards, with proportional unit stacks.
-- Cross-industry Entity Hero cards, metric and attribute tiles, and segmented distribution bars.
-- Charts with source information, centered legends, tooltips, export menus and compatible view switching.
-- Enterprise data tables with ASC/DESC sorting, column visibility, horizontal navigation, copying and export.
-- Fourteen color palettes (thirteen confirmed; palette 10 accent pending) and five font pairings.
-- Identity selection and persistence, centralized geometry, responsive layouts, semantic states and quality checks.
+- Cross-industry Entity Hero cards, metric and attribute tiles, segmented distribution bars.
+- Charts with source information, centered legends, tooltips, exports and compatible view switching.
+- Data tables with ASC/DESC sorting, column visibility, horizontal navigation, copying and exports.
+- Fourteen color palettes (thirteen confirmed; palette 10 accent pending), five font pairings.
+- Identity selection and persistence, geometry, responsive layouts, semantic states and quality checks.
 - Quick Preview, Standard Build and Production Ready execution modes.
 
 ## Installation in Claude
 
-1. Download the installable skill ZIP from Releases when published.
-2. Open Customize / Personalizar → Skills / Habilidades → Create skill → Upload a skill.
-3. Upload the ZIP and enable it. Disable older versions of Code Design to prevent conflicting instructions.
+1. Download the named installable ZIP from Releases.
+2. Customize / Personalizar → Skills / Habilidades → Create skill → Upload a skill.
+3. Upload and enable it. Disable older versions of Code Design to avoid conflicts.
 4. Ask Claude to use **Code Design by Ramón Guillén** and specify your task and execution mode.
 
-For Claude Code, extract the skill folder into the appropriate `.claude/skills` directory. The technical skill identifier is `code-design-by-ramon-guillen`.
+For Claude Code, extract the skill folder into the appropriate .claude/skills directory. Technical identifier: code-design-by-ramon-guillen.
 
-## Status
+## Status and feedback
 
-The v2.8 package is a modular instruction skill, not a standalone application. Package integrity was checked locally; the v2.7 KPI design was user-tested, while integrated v2.8 runtime validation remains pending.
+This is an instruction skill, not a standalone executable UI library. The v2.7 KPI design was user-tested; integrated runtime validation of subsequent modules remains pending. See [changelog](CHANGELOG.md) and [GitHub Issues](https://github.com/guillenr209-del/code-design-by-ramon-guillen/issues).
 
-## Feedback
-
-Report issues or propose improvements through [GitHub Issues](https://github.com/guillenr209-del/code-design-by-ramon-guillen/issues).
-
-**Author:** Ramón Guillén. See the repository's [LICENSE](LICENSE) for licensing terms.
+**Author:** Ramón Guillén. See [LICENSE](LICENSE).

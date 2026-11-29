@@ -8,6 +8,12 @@ A modular instruction skill for professional analytical interfaces with AI. Crea
 
 The latest published installable ZIP is available in [Releases](https://github.com/guillenr209-del/code-design-by-ramon-guillen/releases/latest). Download the explicitly named skill ZIP, not the automatic source-code archives. The v2.9 package is prepared; its release asset must be published separately. The v2.8.0 release remains available.
 
+## v2.10.0 changes — source documentation
+
+- [Visual Design Styles](references/visual-design-styles.md): Bold, Minimalist, Brutalist, Cinematic and Editorial profiles with selection, tokens, composition, motion, analytical applications and QA.
+- Mandatory 60/30/10 allocation, functional component contracts and accessibility remain unchanged.
+- The new reference is published in the repository; installable ZIP integration and runtime validation are pending.
+
 ## v2.9 changes
 
 - [Button Component System](references/buttons.md): reusable action hierarchy, appearance, format, semantics, sizes, states, accessible interaction and QA.

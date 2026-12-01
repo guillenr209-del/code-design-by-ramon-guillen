@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.11.0 — prepared
+- Add profile/workspace glass menu, Light/Dark segmented selector, radial theme reveal.
+- Add six input states and refine button hierarchy, confirmation and motion.
+- Integrate five visual styles from v2.10; preserve existing v2.9 modules and assets.
+- Release ZIP publication and runtime validation pending.
+
 ## v2.10.0 — source documentation
 - Add five visual style profiles, selection/routing rules, implementation tokens, complementary-style scope and acceptance checks.
 - Preserve mandatory color allocation, geometry, analytical components, accessibility and semantic safeguards.

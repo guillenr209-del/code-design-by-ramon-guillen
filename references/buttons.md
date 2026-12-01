@@ -1,4 +1,4 @@
-# Button Component System — v2.9
+# Button Component System — v2.11
 Code Design by Ramón Guillén
 
 ## Architecture and priority
@@ -33,3 +33,6 @@ Check action hierarchy, recognizable labels, optical alignment, padding/radius, 
 
 ## Reference acknowledgment
 Adapted from the user-supplied “Button Component Checklist & Usage Guidelines” credited to @vamshi.work. Original platform references: Apple HIG https://developer.apple.com/design/human-interface-guidelines/ ; Material Design 3 https://m3.material.io/components/buttons/overview ; WCAG 2.2 https://www.w3.org/TR/WCAG22/ ; Android accessibility https://developer.android.com/guide/topics/ui/accessibility . Code Design-specific geometry, routing, integration and acceptance rules are additions; this is an original condensed specification, not a reproduction of the guide.
+
+## v2.11 Action Hierarchy & Confirmation refinement
+Keep existing primary/secondary/tertiary priority independent of appearance and semantic intent. In the reference's four-pattern composition: Default = primary filled accent; Secondary = supporting neutral filled (new allowed alternative to outlined); Ghost = low-emphasis support; Destructive = explicit semantic red text/ghost, separated by divider or space where appropriate. No competing accent-filled actions. Destructive may be subtle on the main screen but explicit in confirmation. Confirmation dialog states action and consequences in plain language, uses explicit action labels (e.g. Conservar simulación / Eliminar simulación), no double negations or ambiguous Yes/No. Use safe cancel action and clear destructive confirmation, default focus to safer action when appropriate, accessible modal focus management and return, Escape/cancel without executing. Do not simulate irreversible action or claim completion before confirmed result. Use neutral secondary filled without changing palette role mapping. See motion.md for hover/pressed/focus/loading/success/confirmation timing; press scales visually only, no layout shift or reduced hit area. Retain established sizes, toolbars, accessible contrast and semantic tokens. Reference video illustrates hierarchy changes; actual motion values are proposed standards rather than measured source timings.

@@ -6,13 +6,21 @@ A modular instruction skill for professional analytical interfaces with AI. Crea
 
 ## Downloads
 
-The latest published installable ZIP is available in [Releases](https://github.com/guillenr209-del/code-design-by-ramon-guillen/releases/latest). Download the explicitly named skill ZIP, not the automatic source-code archives. The v2.9 package is prepared; its release asset must be published separately. The v2.8.0 release remains available.
+The latest published installable ZIP is available in [Releases](https://github.com/guillenr209-del/code-design-by-ramon-guillen/releases/latest). Download the explicitly named skill ZIP, not the automatic source-code archives. The v2.11.0 package is prepared; its release asset must be published separately. Previous v2.9.0 and v2.8.0 releases remain available.
+
+## v2.11.0 changes — Interaction & Motion
+- [Profile & Workspace Menu](references/profile-menu.md): translucent glass, contrast, avatar, Light/Dark segmented control.
+- [Input Field System](references/inputs.md): six states, validation, sizing and accessibility.
+- [Motion & Radial Theme Reveal](references/motion.md): soft-edge circular theme change, capsule animation, microinteractions and reduced-motion fallback.
+- [Button System](references/buttons.md): neutral filled secondary, destructive confirmation and stable pressed/loading geometry.
+- Integrates the five v2.10 visual styles into the prepared ZIP; preserves all v2.9 modules and assets.
+- Installable Release and runtime validation pending.
 
 ## v2.10.0 changes — source documentation
 
 - [Visual Design Styles](references/visual-design-styles.md): Bold, Minimalist, Brutalist, Cinematic and Editorial profiles with selection, tokens, composition, motion, analytical applications and QA.
 - Mandatory 60/30/10 allocation, functional component contracts and accessibility remain unchanged.
-- The new reference is published in the repository; installable ZIP integration and runtime validation are pending.
+- The reference is preserved and integrated into the prepared v2.11 package; runtime validation is pending.
 
 ## v2.9 changes
 
